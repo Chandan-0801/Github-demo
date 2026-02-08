@@ -1,2 +1,2 @@
 # Github-demo
-working of   github
+working of github.
